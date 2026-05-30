@@ -25,3 +25,5 @@ https://github.com/Anuradha052007/FUTURE_FS_02
 
 Live Demo
  https://anuradha052007.github.io/FUTURE_FS_02/
+ Demo:
+Run the project locally using the frontend and backend setup instructions.
