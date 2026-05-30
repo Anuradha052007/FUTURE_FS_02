@@ -24,4 +24,4 @@ gitHub Repository
 https://github.com/Anuradha052007/FUTURE_FS_02
 
 Live Demo
-https://anuradha052007.github.io/FUTURE_FS_02/ 
+ https://anuradha052007.github.io/FUTURE_FS_02/
